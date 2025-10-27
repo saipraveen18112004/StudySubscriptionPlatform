@@ -7,14 +7,7 @@ public class StudySubscription {
     private static final int MAX_MOCK_TEST_SEATS = 10; 
  
     private static Map<String, Integer> seatAvailability = new HashMap<>(); 
- 
-  
-        HOME ASSIGNMENT 
-23CS3305-JAVA PROGRAMMING  
-  
-                                                    Page 9 of 23  
-  
- 
+
     static { 
         seatAvailability.put("Live Classes", MAX_LIVE_CLASS_SEATS); 
         seatAvailability.put("Video Lectures", MAX_VIDEO_LECTURE_SEATS); 
@@ -52,15 +45,7 @@ price, finalPrice);
  
             selectMoreCourses = askForMoreCourses(); 
         } 
-                                                             
-  
-                  HOME ASSIGNMENT 
-         
-23CS3305-JAVA PROGRAMMING  
-  
-                                                 Page 10 of 23  
-  
- 
+                                                         
         writeEnrollmentToFile(enrollmentRecord.toString()); 
         System.out.println("Thank you for using the platform, " + name + "!"); 
     } 
@@ -97,13 +82,6 @@ FileReader("enrollments.txt"))) {
     private static String createHeader(String name) { 
         return String.format("------------------------------------------\nUsername: 
 %s\n", name); 
- 
-  
-        HOME ASSIGNMENT 
-23CS3305-JAVA PROGRAMMING  
-  
-                                                    Page 11 of 23  
-  
     } 
  
   private static String selectMainCourse() { 
@@ -141,15 +119,7 @@ DataStructuresSelect().selectDataStructures();
 Lectures\n3. Mock Tests"); 
         int modeChoice = getValidatedChoice(3); 
         switch (modeChoice) { 
-            case 1: return checkAndEnroll(subCourse, "Live Classes", platform); 
-                                                             
-  
-                  HOME ASSIGNMENT 
-         
-23CS3305-JAVA PROGRAMMING  
-  
-                                                 Page 12 of 23  
-  
+            case 1: return checkAndEnroll(subCourse, "Live Classes", platform);  
             case 2: return checkAndEnroll(subCourse, "Video Lectures", platform); 
             case 3: return checkAndEnroll(subCourse, "Mock Tests", platform); 
             default: return null; 
@@ -186,14 +156,7 @@ another mode.");
     } 
  
     private static String selectTimePeriod() { 
-  System.out.println("------------------------------------------"); 
- 
-  
-        HOME ASSIGNMENT 
-23CS3305-JAVA PROGRAMMING  
-  
-                                                    Page 13 of 23  
-  
+        System.out.println("------------------------------------------"); 
         System.out.println("Select time period:\n1. 6 Months\n2. 1 Year"); 
         int periodChoice = getValidatedChoice(2); 
         return periodChoice == 1 ? "6 Months" : "1 Year"; 
@@ -232,15 +195,7 @@ price, double finalPrice) {
     } 
  
     private static boolean askForMoreCourses() { 
-                                                             
-  
-                  HOME ASSIGNMENT 
-         
-23CS3305-JAVA PROGRAMMING  
-  
-                                                 Page 14 of 23  
-  
-  System.out.println("------------------------------------------"); 
+    System.out.println("------------------------------------------"); 
         System.out.print("Do you want to select another course? (yes/no): "); 
         String moreCourses = sc.next(); 
         sc.nextLine();  
